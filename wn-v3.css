@@ -17,3 +17,8 @@
 
 /* 3.0.1: predictable hidden state and keyboard accessibility */
 .menu-toggle[hidden],.links[hidden]{display:none!important}.section-index{color:#999fa4}.links a:focus-visible{outline-offset:2px}.method summary:focus-visible{outline:2px solid #c8ff00;outline-offset:3px}.option:focus-within,.choices label:focus-within{outline:1px solid #c8ff00;outline-offset:2px}.preview.furniture iframe{pointer-events:none}.home-works .work:focus-visible{outline-offset:3px}@media(max-width:850px){.menu-toggle:not([hidden]){display:block}}
+
+/* 3.0.2 — reserve the same mobile header layout before JavaScript executes */
+.js-ready .menu-toggle{display:none}
+.page-head .eyebrow a,.footer-links a,.method a,.pricing-note a,.principles .work-link{text-decoration:underline;text-underline-offset:.2em}
+@media(max-width:850px){.js-ready .menu-toggle{display:block}.js-ready .links:not(.is-open){display:none!important}.js-ready .links.is-open:not([hidden]){display:grid}.js-ready .menu-toggle[hidden]{display:none!important}}
